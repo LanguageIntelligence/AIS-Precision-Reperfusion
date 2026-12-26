@@ -542,5 +542,3 @@ The dates record manuscript evidence compilation and revision, not a claim of pu
 ### Citation and reuse
 
 Please cite the associated Mini Review once formally published, and cite the relevant original primary source when using specific data or reproducing a table entry. The intent of this repository is evidence organization and traceability. Source dataset access and use remain governed by the licences and terms of the original providers. No third-party raw clinical data are redistributed. Do not use the aggregate tables as a stand-alone clinical decision rule.
-
-**Acknowledgment:** Generative AI assisted manuscript drafting, language editing and evidence organization. The authors retain responsibility for source verification, interpretation and the final content. This revision includes targeted primary-source checks; access varied by publication and the source register does not certify exhaustive independent double-extraction.
