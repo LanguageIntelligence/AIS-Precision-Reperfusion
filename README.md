@@ -4,8 +4,6 @@
 
 **Companion to the Mini Review submitted to Frontiers in Medicine**
 
-Jie Huang, Lu Chen, Wei Mo, Peng Wang, Dengfeng Yao, and Cheng Xu
-
 **Initial evidence compilation:** November 26, 2026  
 **Revised evidence and documentation:** December 26, 2026  
 **Current documentation version:** v1.1.0
@@ -63,9 +61,9 @@ Studies were selected for relevance to defined reperfusion populations, decision
 
 ### 2.2 Study selection and evidence assessment
 
-- Jie Huang selected the studies.
-- Wei Mo assigned descriptive evidence codes in the manuscript's Table 1.
-- Lu Chen checked the evidence ratings.
+- The authors selected the studies.
+- The authors assigned descriptive evidence codes in the manuscript's Table 1.
+- The authors checked the evidence ratings.
 - Coding describes what a study reports or evaluates. It is not a formal risk-of-bias rating, independent duplicate-review procedure, or graded certainty-of-evidence system.
 - Numerical data retain their original units, study arms, analysis populations and assessment times. When an available denominator differs from the enrolled population, the available denominator is retained.
 - Recalculations are labelled as derived values and kept apart from original published values.
